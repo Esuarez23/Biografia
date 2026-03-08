@@ -1,0 +1,23 @@
+.bio-img {
+  height: 600px !important;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.bio-text {
+    text-shadow: 2px 2px 6px black; 
+}
+
+.galeria-img{
+  width: 110% !important;
+  height: 350px !important; 
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.3s;
+  border-radius: 10px;
+}
+
+.galeria-img:hover {
+  transform: scale(1.05);
+}
+ 
